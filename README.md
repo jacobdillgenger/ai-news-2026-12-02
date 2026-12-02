@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **53** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **57** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:41 | 4 | [2026-12-02_0941.md](2026-12-02_0941.md) | Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in… |
 | 09:17 | 8 | [2026-12-02_0917.md](2026-12-02_0917.md) | CrowdGPT: 17-Jähriger entwickelt KI-Modell – und braucht dafür deine GPU |
 | 08:50 | 1 | [2026-12-02_0850.md](2026-12-02_0850.md) | Космический суперкомпьютер Kyber Galaxy Маска и Хуанга получит солнечные панели размером… |
 | 08:30 | 4 | [2026-12-02_0830.md](2026-12-02_0830.md) | Владельцам RTX 4090 предлагают увеличить памяти с 24 до 48 ГБ. Модификация обойдется в 17… |
