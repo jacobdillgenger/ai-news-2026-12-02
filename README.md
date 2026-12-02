@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **254** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **269** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:17 | 15 | [2026-12-02_1817.md](2026-12-02_1817.md) | Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model |
 | 17:49 | 7 | [2026-12-02_1749.md](2026-12-02_1749.md) | Les jouets animés par IA de plus en plus décriés pour leurs risques de dépendance des enf… |
 | 17:31 | 15 | [2026-12-02_1731.md](2026-12-02_1731.md) | Gaming: Indiepublisher kritisieren Valve nach Absage des Steam Next Fest |
 | 17:15 | 15 | [2026-12-02_1715.md](2026-12-02_1715.md) | Cloud and AI Development Act: Grünen-Abgeordnete warnt vor 73-Milliarden-Belastung durch… |
