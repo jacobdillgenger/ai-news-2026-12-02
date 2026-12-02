@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:26 | 2 | [2026-12-02_0726.md](2026-12-02_0726.md) | Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding |
 | 07:10 | 1 | [2026-12-02_0710.md](2026-12-02_0710.md) | NHS patients in England to be offered AI test that can predict heart attacks a decade in… |
 | 06:54 | 2 | [2026-12-02_0654.md](2026-12-02_0654.md) | Amazon Unveils Trainium3SR Chip to Speed Up AI Inference |
 | 06:26 | 3 | [2026-12-02_0626.md](2026-12-02_0626.md) | OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats |
