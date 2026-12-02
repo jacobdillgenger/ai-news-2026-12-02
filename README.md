@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **28** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:10 | 1 | [2026-12-02_0710.md](2026-12-02_0710.md) | NHS patients in England to be offered AI test that can predict heart attacks a decade in… |
 | 06:54 | 2 | [2026-12-02_0654.md](2026-12-02_0654.md) | Amazon Unveils Trainium3SR Chip to Speed Up AI Inference |
 | 06:26 | 3 | [2026-12-02_0626.md](2026-12-02_0626.md) | OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats |
 | 06:05 | 3 | [2026-12-02_0605.md](2026-12-02_0605.md) | Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies |
