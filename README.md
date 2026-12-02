@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **174** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **188** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:49 | 14 | [2026-12-02_1549.md](2026-12-02_1549.md) | Trained on a million virtual robots, an AI can control real arms it has never seen |
 | 15:23 | 5 | [2026-12-02_1523.md](2026-12-02_1523.md) | Did Anthropic just break encryption? – podcast |
 | 15:07 | 13 | [2026-12-02_1507.md](2026-12-02_1507.md) | Без наличных и карт: в «Яндекс Go» запустили оплату проезда в транспорте в 40 городах Рос… |
 | 14:51 | 12 | [2026-12-02_1451.md](2026-12-02_1451.md) | Деров вернул стену: в Telegram появится лента новостей, но пока не для всех |
