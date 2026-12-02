@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **232** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **247** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:31 | 15 | [2026-12-02_1731.md](2026-12-02_1731.md) | Gaming: Indiepublisher kritisieren Valve nach Absage des Steam Next Fest |
 | 17:15 | 15 | [2026-12-02_1715.md](2026-12-02_1715.md) | Cloud and AI Development Act: Grünen-Abgeordnete warnt vor 73-Milliarden-Belastung durch… |
 | 16:50 | 6 | [2026-12-02_1650.md](2026-12-02_1650.md) | My Apple Watch Recorded Other Peoples’ Conversations |
 | 16:35 | 8 | [2026-12-02_1635.md](2026-12-02_1635.md) | Britons should open two bank accounts in case of AI cyber-attacks, says minister |
