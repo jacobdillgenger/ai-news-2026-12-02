@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:47 | 2 | [2026-12-02_0547.md](2026-12-02_0547.md) | 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked |
 | 05:04 | 1 | [2026-12-02_0504.md](2026-12-02_0504.md) | Researchers help to shape new AI publishing policy |
 | 03:48 | 1 | [2026-12-02_0348.md](2026-12-02_0348.md) | US parents sue Google to ‘eliminate’ Gemini AI technology from schools |
 | 02:34 | 2 | [2026-12-02_0234.md](2026-12-02_0234.md) | NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines |
