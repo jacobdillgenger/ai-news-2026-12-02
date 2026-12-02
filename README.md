@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **365** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **374** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:45 | 9 | [2026-12-02_2245.md](2026-12-02_2245.md) | AI brings new intelligence to legacy industrial automation systems |
 | 22:29 | 2 | [2026-12-02_2229.md](2026-12-02_2229.md) | Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up |
 | 22:11 | 7 | [2026-12-02_2211.md](2026-12-02_2211.md) | The next AI battleground isn’t the model. It’s the enterprise |
 | 21:46 | 8 | [2026-12-02_2146.md](2026-12-02_2146.md) | Film editing tool flags split-second changes so editors can test more cuts |
