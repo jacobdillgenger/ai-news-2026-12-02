@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **53** digests · **356** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **54** digests · **363** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:11 | 7 | [2026-12-02_2211.md](2026-12-02_2211.md) | The next AI battleground isn’t the model. It’s the enterprise |
 | 21:46 | 8 | [2026-12-02_2146.md](2026-12-02_2146.md) | Film editing tool flags split-second changes so editors can test more cuts |
 | 21:16 | 4 | [2026-12-02_2116.md](2026-12-02_2116.md) | Business Insider to cut a quarter of their staff as AI disrupts website traffic |
 | 21:00 | 9 | [2026-12-02_2100.md](2026-12-02_2100.md) | OpenAI models crack 'hardest' UK cybersecurity test |
