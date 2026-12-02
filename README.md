@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **57** digests · **381** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **58** digests · **389** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:37 | 8 | [2026-12-02_2337.md](2026-12-02_2337.md) | Shrinking platform teams swap million-alert days for root causes delivered in minutes |
 | 23:10 | 7 | [2026-12-02_2310.md](2026-12-02_2310.md) | Amazon Removing AI-Powered Toys After Series of “Chucky”-Like Incidents |
 | 22:45 | 9 | [2026-12-02_2245.md](2026-12-02_2245.md) | AI brings new intelligence to legacy industrial automation systems |
 | 22:29 | 2 | [2026-12-02_2229.md](2026-12-02_2229.md) | Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up |
