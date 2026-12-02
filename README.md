@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **74** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **79** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:20 | 5 | [2026-12-02_1120.md](2026-12-02_1120.md) | Rechenzentren im All: Warum SpaceX jedes Jahr Chips für 19 Milliarden Dollar in die Umlau… |
 | 10:50 | 8 | [2026-12-02_1050.md](2026-12-02_1050.md) | Opami says its privacy model misses 8.3% of private data, Google 59.5% |
 | 10:24 | 3 | [2026-12-02_1024.md](2026-12-02_1024.md) | KI: Etwa 40 Prozent der Deutschen nutzen generative Künstliche Intelligenz |
 | 10:08 | 6 | [2026-12-02_1008.md](2026-12-02_1008.md) | Новости с объяснениями: VK запустила нейропоиск в проектах Mail |
