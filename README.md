@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **48** digests · **315** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **49** digests · **327** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:23 | 12 | [2026-12-02_2023.md](2026-12-02_2023.md) | Anthropic says how people use Claude tracks wellbeing more than how much |
 | 19:58 | 6 | [2026-12-02_1958.md](2026-12-02_1958.md) | Risiken durch KI: NSA schlägt Alarm: Schnell zu neuer Verschlüsselung wechseln |
 | 19:34 | 12 | [2026-12-02_1934.md](2026-12-02_1934.md) | Anthropic действительно совершили прорыв в криптографии, но это не взлом RSA |
 | 19:11 | 9 | [2026-12-02_1911.md](2026-12-02_1911.md) | Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for th… |
