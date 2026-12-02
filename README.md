@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **297** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **309** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:34 | 12 | [2026-12-02_1934.md](2026-12-02_1934.md) | Anthropic действительно совершили прорыв в криптографии, но это не взлом RSA |
 | 19:11 | 9 | [2026-12-02_1911.md](2026-12-02_1911.md) | Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for th… |
 | 18:56 | 9 | [2026-12-02_1856.md](2026-12-02_1856.md) | Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen |
 | 18:39 | 10 | [2026-12-02_1839.md](2026-12-02_1839.md) | AI agents in regulated industries revive the cloud trust debate |
