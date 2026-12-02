@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **40** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **44** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:30 | 4 | [2026-12-02_0830.md](2026-12-02_0830.md) | Владельцам RTX 4090 предлагают увеличить памяти с 24 до 48 ГБ. Модификация обойдется в 17… |
 | 08:05 | 6 | [2026-12-02_0805.md](2026-12-02_0805.md) | AI-enabled hack appears to spook Andy Burnham into pushing for safeguards |
 | 07:45 | 3 | [2026-12-02_0745.md](2026-12-02_0745.md) | Künstliche Intelligenz: Wie googeln auf Ketamin |
 | 07:26 | 2 | [2026-12-02_0726.md](2026-12-02_0726.md) | Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding |
