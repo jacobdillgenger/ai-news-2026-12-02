@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **7** digests · **17** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **8** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:04 | 1 | [2026-12-02_0504.md](2026-12-02_0504.md) | Researchers help to shape new AI publishing policy |
 | 03:48 | 1 | [2026-12-02_0348.md](2026-12-02_0348.md) | US parents sue Google to ‘eliminate’ Gemini AI technology from schools |
 | 02:34 | 2 | [2026-12-02_0234.md](2026-12-02_0234.md) | NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines |
 | 02:11 | 1 | [2026-12-02_0211.md](2026-12-02_0211.md) | Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it stil… |
