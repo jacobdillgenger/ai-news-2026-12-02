@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **279** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **288** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:56 | 9 | [2026-12-02_1856.md](2026-12-02_1856.md) | Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen |
 | 18:39 | 10 | [2026-12-02_1839.md](2026-12-02_1839.md) | AI agents in regulated industries revive the cloud trust debate |
 | 18:17 | 15 | [2026-12-02_1817.md](2026-12-02_1817.md) | Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model |
 | 17:49 | 7 | [2026-12-02_1749.md](2026-12-02_1749.md) | Les jouets animés par IA de plus en plus décriés pour leurs risques de dépendance des enf… |
