@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **203** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **211** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:35 | 8 | [2026-12-02_1635.md](2026-12-02_1635.md) | Britons should open two bank accounts in case of AI cyber-attacks, says minister |
 | 16:18 | 15 | [2026-12-02_1618.md](2026-12-02_1618.md) | Nvidia’s Tim Teter Faces House Questions on AI Chip Export Controls |
 | 15:49 | 14 | [2026-12-02_1549.md](2026-12-02_1549.md) | Trained on a million virtual robots, an AI can control real arms it has never seen |
 | 15:23 | 5 | [2026-12-02_1523.md](2026-12-02_1523.md) | Did Anthropic just break encryption? – podcast |
