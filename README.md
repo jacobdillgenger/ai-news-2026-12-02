@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **26** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:26 | 3 | [2026-12-02_0626.md](2026-12-02_0626.md) | OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats |
 | 06:05 | 3 | [2026-12-02_0605.md](2026-12-02_0605.md) | Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies |
 | 05:47 | 2 | [2026-12-02_0547.md](2026-12-02_0547.md) | 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked |
 | 05:04 | 1 | [2026-12-02_0504.md](2026-12-02_0504.md) | Researchers help to shape new AI publishing policy |
