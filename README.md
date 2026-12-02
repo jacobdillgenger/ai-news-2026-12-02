@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **58** digests · **389** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **59** digests · **390** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:56 | 1 | [2026-12-02_2356.md](2026-12-02_2356.md) | Батареи без лития стали в пять раз долговечнее — ученые увеличили срок службы хлорид-ионн… |
 | 23:37 | 8 | [2026-12-02_2337.md](2026-12-02_2337.md) | Shrinking platform teams swap million-alert days for root causes delivered in minutes |
 | 23:10 | 7 | [2026-12-02_2310.md](2026-12-02_2310.md) | Amazon Removing AI-Powered Toys After Series of “Chucky”-Like Incidents |
 | 22:45 | 9 | [2026-12-02_2245.md](2026-12-02_2245.md) | AI brings new intelligence to legacy industrial automation systems |
