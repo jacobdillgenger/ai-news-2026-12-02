@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **63** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **66** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:24 | 3 | [2026-12-02_1024.md](2026-12-02_1024.md) | KI: Etwa 40 Prozent der Deutschen nutzen generative Künstliche Intelligenz |
 | 10:08 | 6 | [2026-12-02_1008.md](2026-12-02_1008.md) | Новости с объяснениями: VK запустила нейропоиск в проектах Mail |
 | 09:41 | 4 | [2026-12-02_0941.md](2026-12-02_0941.md) | Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in… |
 | 09:17 | 8 | [2026-12-02_0917.md](2026-12-02_0917.md) | CrowdGPT: 17-Jähriger entwickelt KI-Modell – und braucht dafür deine GPU |
