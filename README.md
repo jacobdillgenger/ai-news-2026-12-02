@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **83** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **92** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:57 | 9 | [2026-12-02_1157.md](2026-12-02_1157.md) | Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely |
 | 11:37 | 4 | [2026-12-02_1137.md](2026-12-02_1137.md) | Стало известно, когда выйдут монстры автономности Honor X90 Pro Max и Honor Power 3, а та… |
 | 11:20 | 5 | [2026-12-02_1120.md](2026-12-02_1120.md) | Rechenzentren im All: Warum SpaceX jedes Jahr Chips für 19 Milliarden Dollar in die Umlau… |
 | 10:50 | 8 | [2026-12-02_1050.md](2026-12-02_1050.md) | Opami says its privacy model misses 8.3% of private data, Google 59.5% |
