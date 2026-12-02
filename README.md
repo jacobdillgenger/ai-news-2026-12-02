@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **344** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **348** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:16 | 4 | [2026-12-02_2116.md](2026-12-02_2116.md) | Business Insider to cut a quarter of their staff as AI disrupts website traffic |
 | 21:00 | 9 | [2026-12-02_2100.md](2026-12-02_2100.md) | OpenAI models crack 'hardest' UK cybersecurity test |
 | 20:41 | 8 | [2026-12-02_2041.md](2026-12-02_2041.md) | Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now) |
 | 20:23 | 12 | [2026-12-02_2023.md](2026-12-02_2023.md) | Anthropic says how people use Claude tracks wellbeing more than how much |
