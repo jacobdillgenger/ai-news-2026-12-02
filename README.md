@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **27** digests · **99** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **28** digests · **107** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:46 | 8 | [2026-12-02_1246.md](2026-12-02_1246.md) | Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein |
 | 12:17 | 7 | [2026-12-02_1217.md](2026-12-02_1217.md) | Gemini bekommt Computer Use auf dem Mac, Claude eine Apple-Watch-App |
 | 11:57 | 9 | [2026-12-02_1157.md](2026-12-02_1157.md) | Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely |
 | 11:37 | 4 | [2026-12-02_1137.md](2026-12-02_1137.md) | Стало известно, когда выйдут монстры автономности Honor X90 Pro Max и Honor Power 3, а та… |
