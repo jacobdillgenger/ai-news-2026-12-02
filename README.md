@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **363** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **365** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:29 | 2 | [2026-12-02_2229.md](2026-12-02_2229.md) | Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up |
 | 22:11 | 7 | [2026-12-02_2211.md](2026-12-02_2211.md) | The next AI battleground isn’t the model. It’s the enterprise |
 | 21:46 | 8 | [2026-12-02_2146.md](2026-12-02_2146.md) | Film editing tool flags split-second changes so editors can test more cuts |
 | 21:16 | 4 | [2026-12-02_2116.md](2026-12-02_2116.md) | Business Insider to cut a quarter of their staff as AI disrupts website traffic |
