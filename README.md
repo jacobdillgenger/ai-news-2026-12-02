@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **107** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **113** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:11 | 6 | [2026-12-02_1311.md](2026-12-02_1311.md) | Erst Riemannsche Vermutung knacken, dann Krankheiten heilen? Das große Problem der KI-Fir… |
 | 12:46 | 8 | [2026-12-02_1246.md](2026-12-02_1246.md) | Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein |
 | 12:17 | 7 | [2026-12-02_1217.md](2026-12-02_1217.md) | Gemini bekommt Computer Use auf dem Mac, Claude eine Apple-Watch-App |
 | 11:57 | 9 | [2026-12-02_1157.md](2026-12-02_1157.md) | Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely |
