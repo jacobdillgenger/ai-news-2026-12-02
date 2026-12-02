@@ -1,10 +1,11 @@
 # AI News · 2 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **120** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **130** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:03 | 10 | [2026-12-02_1403.md](2026-12-02_1403.md) | Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture |
 | 13:37 | 7 | [2026-12-02_1337.md](2026-12-02_1337.md) | Neues KI-Modell von Deepmind simuliert Wirkung Tausender Medikamente auf menschliche Zell… |
 | 13:11 | 6 | [2026-12-02_1311.md](2026-12-02_1311.md) | Erst Riemannsche Vermutung knacken, dann Krankheiten heilen? Das große Problem der KI-Fir… |
 | 12:46 | 8 | [2026-12-02_1246.md](2026-12-02_1246.md) | Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein |
